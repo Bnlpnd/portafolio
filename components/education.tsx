@@ -39,17 +39,17 @@ export default function Education() {
                 />
               </div>
               <h3 className="text-sm font-bold text-[hsl(var(--fg))] mb-1">
-                Bachiller en Ingeniería de Sistemas
+                Ingeniera de Sistemas y Computación
               </h3>
               <p className="text-xs text-[hsl(var(--accent))] font-medium mb-3">
                 USAT
               </p>
               <p className="text-xs text-[hsl(var(--fg-muted))] leading-relaxed">
-                Universidad Católica Santo Toribio de Mogrovejo. Finalización
+                Universidad Santo Toribio de Mogrovejo. Finalización
                 2025.
               </p>
               <div className="mt-3 px-2.5 py-1 inline-block text-[10px] font-medium text-[hsl(var(--accent))] bg-[hsl(var(--accent-subtle))] rounded-md">
-                Título en trámite
+                Título profesional obtenido
               </div>
             </div>
           </StaggerItem>

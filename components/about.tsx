@@ -13,7 +13,7 @@ const highlights = [
     icon: GraduationCap,
     title: "Formación",
     value: "Ing. de Sistemas",
-    detail: "Universidad Católica Santo Toribio de Mogrovejo",
+    detail: "Universidad Santo Toribio de Mogrovejo",
   },
   {
     icon: Briefcase,
@@ -53,7 +53,7 @@ export default function About() {
         <div className="grid lg:grid-cols-2 gap-16 items-start mb-20">
           <AnimatedSection variant="slideLeft" className="space-y-6">
             <p className="text-[hsl(var(--fg-muted))] leading-relaxed text-base">
-              Bachiller en Ingeniería de Sistemas por la Universidad Católica
+              Ingeniera de Sistemas y Computación por la Universidad
               Santo Toribio de Mogrovejo con experiencia práctica en{" "}
               <span className="text-[hsl(var(--fg))] font-medium">
                 desarrollo de sistemas web, gestión de bases de datos y
